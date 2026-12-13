@@ -1,0 +1,12 @@
+.env*
+.keys
+*.key
+*.pem
+*.sqlite*
+*.db
+*.session
+*.log
+.venv/
+__pycache__/
+node_modules/
+private/

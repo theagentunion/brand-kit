@@ -1,0 +1,1 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none"><defs><path id="module" d="M28 8H42L44 10V36L36 44H10L8 42V28L10 26H24L26 24V10Z"/></defs><g fill="#73dead"><use href="#module"/><use href="#module" transform="rotate(90 50 50)"/><use href="#module" transform="rotate(180 50 50)"/><use href="#module" transform="rotate(270 50 50)"/></g></svg>

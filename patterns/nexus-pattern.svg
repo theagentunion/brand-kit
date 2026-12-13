@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500" fill="none">
+<defs>
+ <linearGradient id="base" x2="1" y2="1"><stop stop-color="#0d1212"/><stop offset="1" stop-color="#101e19"/></linearGradient>
+ <linearGradient id="fade"><stop offset=".35" stop-color="white" stop-opacity="0"/><stop offset=".75" stop-color="white"/></linearGradient>
+ <path id="tile-module" d="M28 8H42L44 10V36L36 44H10L8 42V28L10 26H24L26 24V10Z"/>
+ <pattern id="grid" width="80" height="80" patternUnits="userSpaceOnUse" x="1160" y="210">
+  <path d="M0 0H80V80" stroke="#73dead" stroke-opacity=".035"/>
+  <g transform="translate(12.5 12.5) scale(.55)" stroke="#42b78c" stroke-opacity=".13" stroke-width="1">
+   <use href="#tile-module"/><use href="#tile-module" transform="rotate(90 50 50)"/><use href="#tile-module" transform="rotate(180 50 50)"/><use href="#tile-module" transform="rotate(270 50 50)"/>
+  </g>
+ </pattern>
+ <mask id="right"><rect width="1500" height="500" fill="url(#fade)"/></mask>
+</defs>
+<rect width="1500" height="500" fill="url(#base)"/>
+<rect width="1500" height="500" fill="url(#grid)" mask="url(#right)"/>
+</svg>

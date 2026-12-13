@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+<defs>
+  <path id="module" d="M28 8H42L44 10V36L36 44H10L8 42V28L10 26H24L26 24V10Z"/>
+  <path id="rail" d="M33 16V31L31 33H16"/>
+  <g id="shape"><use href="#module"/><use href="#module" transform="rotate(90 50 50)"/><use href="#module" transform="rotate(180 50 50)"/><use href="#module" transform="rotate(270 50 50)"/></g>
+  <g id="rails"><use href="#rail"/><use href="#rail" transform="rotate(90 50 50)"/><use href="#rail" transform="rotate(180 50 50)"/><use href="#rail" transform="rotate(270 50 50)"/></g>
+  <linearGradient id="face" x1="14" y1="8" x2="83" y2="92" gradientUnits="userSpaceOnUse"><stop stop-color="#8de7bb"/><stop offset=".4" stop-color="#73dead"/><stop offset="1" stop-color="#42b78c"/></linearGradient>
+  <linearGradient id="edge" x1="18" y1="8" x2="80" y2="92" gradientUnits="userSpaceOnUse"><stop stop-color="#a0ebc8"/><stop offset=".48" stop-color="#6bcea4"/><stop offset="1" stop-color="#358c6b"/></linearGradient>
+<mask id="face-mask" x="0" y="0" width="100" height="100" maskUnits="userSpaceOnUse"><use href="#shape" fill="white"/></mask>
+<mask id="edge-mask" x="0" y="0" width="100" height="100" maskUnits="userSpaceOnUse"><use href="#shape" fill="none" stroke="white" stroke-width=".25" stroke-linejoin="miter"/></mask>
+</defs>
+<use href="#shape" transform="translate(0 .75)" fill="#328c69"/>
+<rect width="100" height="100" fill="url(#face)" mask="url(#face-mask)"/>
+<rect width="100" height="100" fill="url(#edge)" mask="url(#edge-mask)"/>
+<use href="#rails" stroke="#27694f" stroke-opacity=".2" stroke-width=".45"/>
+</svg>
