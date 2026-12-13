@@ -1,0 +1,112 @@
+{
+  "schema": "agent-union/publication/v2",
+  "repository": "brand-kit",
+  "scope": "public documentation, examples and approved assets; application source excluded",
+  "files": [
+    {
+      "path": ".github/workflows/checks.yml",
+      "bytes": 520,
+      "sha256": "d50944f4fbb40eccdb5f70873647fbebb11afc2bb460483dd188083c715f9dbb"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 98,
+      "sha256": "01b2d8a168efe3206f49071e59c3b7213cad5a5122ed6acabc7877a1b0f3cc25"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 235,
+      "sha256": "bc7245e70272559dcd46a48f43812835d642f3f69d4e99a7574210c532fe50d2"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "bytes": 774,
+      "sha256": "9077939d49ed5bd924a2f91185d02474163aa9cd29074a52256cacf0cbf45d79"
+    },
+    {
+      "path": "docs/asset-inventory.md",
+      "bytes": 1313,
+      "sha256": "2bccc7194f1ebcac936c2d4013efad6cfd9c0802d4b73bd969595f08b58df040"
+    },
+    {
+      "path": "docs/colors-and-type.md",
+      "bytes": 626,
+      "sha256": "ea9a4a9b4711238f7626505a460172dac83c3c182e59c8547cf00bb45924ddca"
+    },
+    {
+      "path": "docs/usage.md",
+      "bytes": 1109,
+      "sha256": "675eb7424de254730f8b73afdb2fc4af33cdaec11e422d262bd09f2ba02484c0"
+    },
+    {
+      "path": "fonts/Manrope.OFL.txt",
+      "bytes": 4386,
+      "sha256": "d6a309fcfb963d329a93baf9df66fa5f3c23a4be2b5f67edf24d6cafecde12ac"
+    },
+    {
+      "path": "fonts/Manrope.ttf",
+      "bytes": 164700,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "LICENSE.md",
+      "bytes": 540,
+      "sha256": "c9219db68b9d4dfafd19601dcd10702ccbef090f07bbddce1407fd570e737fd9"
+    },
+    {
+      "path": "logos/agent-union-avatar.png",
+      "bytes": 30671,
+      "sha256": "72d3b4f5c2d27c298b03723467e4882167aebc46001dd4fc8b0d335e4a0bb924"
+    },
+    {
+      "path": "logos/agent-union-logo-dark.png",
+      "bytes": 170177,
+      "sha256": "3603dd043847ea9b9b3d35df651ab8c019945a3411a8541d4e1b2b1f327be776"
+    },
+    {
+      "path": "logos/agent-union-logo.png",
+      "bytes": 256757,
+      "sha256": "628762c01a83c7a471d4a425526669d90b422aff1ebaa477947c6319470ff598"
+    },
+    {
+      "path": "logos/nexus-flat.svg",
+      "bytes": 366,
+      "sha256": "63745b2780afc868cce79ff8d20d84a97b5c9eb93c8bdb070780486e2d54f293"
+    },
+    {
+      "path": "logos/nexus.svg",
+      "bytes": 1630,
+      "sha256": "462a88cad94ac36f6e94a2ce08a551d1b088175ca8422167ba1b704d50130ab4"
+    },
+    {
+      "path": "patterns/nexus-pattern.svg",
+      "bytes": 1149,
+      "sha256": "fe792707bbff3a1c41d42bacb7dfabe1333eec7712f354db8b96d37435bf9f82"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1511,
+      "sha256": "2db78baacaaf7e40e0c1799d06071c454d034b104f7bb48d4a46448267bf483b"
+    },
+    {
+      "path": "SECURITY.md",
+      "bytes": 357,
+      "sha256": "2f9413e1bf6acd9b7c01e7edd34216873906f5e25e530c97b32cbda4da9a9804"
+    },
+    {
+      "path": "social/social-card.png",
+      "bytes": 269697,
+      "sha256": "b406586d61cd631092fb5c5a1608e600a91835fdfa8a2e2fc2804dc6b68dccf4"
+    },
+    {
+      "path": "social/x-banner.png",
+      "bytes": 254148,
+      "sha256": "595e6ee46679797193698ff9906c4e66adf6f45378b0883b465968dfc73ff6d6"
+    },
+    {
+      "path": "tools/checks.py",
+      "bytes": 4382,
+      "sha256": "1803365b5decc36a9bb0d01231a1d762c3772ca6e5b9a0bf33fe88d03c0c81bb"
+    }
+  ]
+}
